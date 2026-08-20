@@ -1,5 +1,11 @@
 Cancer Prediction System
 
+A machine learning-based web application...
+## 🚀 Live Demo
+
+👉 Open Cancer Prediction System
+[https://nitishkumar1418-cancer-prediction-py-app-dokgl4.streamlit.app/]
+
 An AI-driven Machine Learning web application that predicts cancer risk based on medical input parameters.
 Built using Python and Streamlit, the system performs data preprocessing, model training, and real-time prediction through an interactive user interface.
 
